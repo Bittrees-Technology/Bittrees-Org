@@ -7,7 +7,7 @@
       "href": "https://gov.bittrees.org",
       "box": "border-orange-600 shadow-orange-600 hover:shadow-orange-800",
       "owner": null,
-      "lastReviewed": "2026-09-05",
+      "lastReviewed": "2026-12-08",
       "group": "dao",
       "accent": "governance"
     },
@@ -17,7 +17,7 @@
       "href": "https://research.bittrees.org/about",
       "box": "border-green-600 shadow-green-600 hover:shadow-green-800",
       "owner": null,
-      "lastReviewed": "2026-09-05",
+      "lastReviewed": "2026-12-08",
       "group": "dao",
       "accent": "research"
     },
@@ -27,7 +27,7 @@
       "href": "https://capital.bittrees.org",
       "box": "border-gray-400 shadow-gray-500 hover:shadow-gray-700",
       "owner": null,
-      "lastReviewed": "2026-09-05",
+      "lastReviewed": "2026-12-08",
       "group": "dao",
       "accent": "capital"
     },
